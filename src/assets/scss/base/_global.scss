@@ -1,0 +1,53 @@
+@use "../abstracts" as *;
+@use "../modules/header";
+@use "../modules/footer";
+@use "../modules/button";
+@use "../modules/capsule-card";
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: $font-body;
+    line-height: 1.6;
+    color: $color-ink;
+    background: $color-bg;
+}
+
+h1,
+h2,
+h3 {
+    font-family: $font-title;
+    line-height: 1.1;
+}
+
+h1 {
+    font-size: rem(40);
+    font-weight: 800;
+
+    @include desktop {
+        font-size: rem(60);
+    }
+}
+
+main {
+    @include flex-column(32px);
+    flex: 1;
+    width: 100%;
+    padding: 48px 24px 72px;
+
+    @include desktop {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding-block: 96px;
+    }
+}
+
+.lead {
+    font-size: rem(18);
+    color: $color-text-muted;
+
+    @include desktop {
+        font-size: rem(20);
+    }
+}

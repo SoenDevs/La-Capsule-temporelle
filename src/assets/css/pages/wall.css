@@ -1,0 +1,29 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (min-width: 1024px) {
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 64px;
+  }
+  .capsule-card {
+    margin-top: 96px;
+  }
+  .intro + .capsule-card {
+    margin-top: 0;
+  }
+  .capsule-card__open {
+    margin-top: auto;
+  }
+  .btn {
+    grid-column: 1/-1;
+    justify-self: start;
+    padding: 0 28px;
+  }
+}
+
+/*# sourceMappingURL=wall.css.map */

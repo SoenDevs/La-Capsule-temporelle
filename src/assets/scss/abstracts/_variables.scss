@@ -1,0 +1,23 @@
+$color-bg: #F6F4EE;
+$color-surface: #FFFFFF;
+$color-surface-alt: #EFEBE1;
+$color-border: #E4E0D5;
+$color-border-strong: #CFC9BA;
+$color-ink: #141A2B;
+$color-text-muted: #4A5168;
+
+$themes: (
+    souvenir: #C4A7FF,
+    objectif: #5ED8A6,
+    humour: #FFD166,
+    defi: #FF8A65
+);
+
+
+
+$font-body: 'Instrument Sans', system-ui, sans-serif;
+$font-title: 'Bricolage Grotesque', 'Instrument Sans', sans-serif;
+$font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+$radius: 999px;
+$tap-size: 44px;

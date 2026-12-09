@@ -1,0 +1,28 @@
+@use "../abstracts" as *;
+
+.actions {
+    @include flex-column(12px);
+}
+
+@include desktop {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 15%;
+        align-content: center;
+    }
+
+    .actions {
+        flex-direction: row;
+    }
+
+    .btn {
+        padding: 0 28px;
+    }
+
+    .capsule-card {
+        grid-column: 2;
+        grid-row: 1 / 4;
+        align-self: center;
+    }
+}

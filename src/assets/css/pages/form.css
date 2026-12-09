@@ -1,0 +1,46 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form__field,
+.form legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.form input,
+.form textarea {
+  padding: 14px 16px;
+  border: 1px solid #CFC9BA;
+  border-radius: 12px;
+  background: #FFFFFF;
+  cursor: pointer;
+}
+.form legend {
+  margin-bottom: 8px;
+}
+.form fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 0;
+}
+.form .theme-chip {
+  padding: 10px 16px;
+  border: 1px solid #CFC9BA;
+  border-radius: 999px;
+  background: #FFFFFF;
+  cursor: pointer;
+}
+.form .theme-chip:has(:checked) {
+  border-color: #141A2B;
+}
+.form .theme-chip input {
+  position: absolute;
+  opacity: 0;
+}
+
+/*# sourceMappingURL=form.css.map */

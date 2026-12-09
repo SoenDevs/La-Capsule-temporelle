@@ -1,0 +1,35 @@
+@use "../abstracts" as *;
+
+.intro {
+    @include flex-column(12px);
+}
+
+@include desktop {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 64px;
+    }
+
+    .capsule-card {
+        margin-top: 96px;
+    }
+
+    .intro + .capsule-card {
+        margin-top: 0;
+    }
+
+    .capsule-card__open {
+        margin-top: auto;
+    }
+
+    // .intro {
+    //     grid-column: 1 / -1;
+    // }
+
+    .btn {
+        grid-column: 1 / -1;
+        justify-self: start;
+        padding: 0 28px;
+    }
+}

@@ -1,0 +1,28 @@
+@use "../abstracts" as *;
+
+.footer {
+    @include flex-column(20px);
+    padding: 36px 24px;
+    border-top: 1px solid $color-border;
+    background: $color-surface-alt;
+    font-size: rem(14);
+    color: $color-text-muted;
+
+    &__title {
+        @include title(rem(17));
+        color: $color-ink;
+    }
+
+    ul {
+        display: flex;
+        gap: 24px;
+        list-style: none;
+    }
+
+    @include desktop {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding-inline: 17%;
+    }
+}

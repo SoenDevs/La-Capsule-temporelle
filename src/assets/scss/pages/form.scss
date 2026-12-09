@@ -1,0 +1,49 @@
+@use "../abstracts" as *;
+
+.form {
+    @include flex-column(20px);
+
+    &__field,
+    legend {
+        @include flex-column(8px);
+        font-size: rem(14);
+        font-weight: 600;
+    }
+
+    input,
+    textarea {
+        padding: 14px 16px;
+        border: 1px solid $color-border-strong;
+        border-radius: 12px;
+        background: $color-surface;
+        cursor: pointer;
+    }
+
+    legend {
+        margin-bottom: 8px;
+    }
+
+    fieldset {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        border: 0;
+    }
+
+    .theme-chip {
+        padding: 10px 16px;
+        border: 1px solid $color-border-strong;
+        border-radius: $radius;
+        background: $color-surface;
+        cursor: pointer;
+
+        &:has(:checked) {
+            border-color: $color-ink;
+        }
+
+        input {
+            position: absolute;
+            opacity: 0;
+        }
+    }
+}

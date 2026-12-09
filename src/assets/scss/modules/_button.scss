@@ -1,0 +1,17 @@
+@use "../abstracts" as *;
+
+.btn {
+    @include flex-center;
+    min-height: 52px;
+    border-radius: $radius;
+    font-weight: 600;
+
+    &--primary {
+        background: $color-ink;
+        color: #fff;
+    }
+
+    &--ghost {
+        border: 1px solid $color-border-strong;
+    }
+}

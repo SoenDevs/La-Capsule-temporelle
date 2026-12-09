@@ -1,0 +1,80 @@
+@use "../abstracts" as *;
+
+.header {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 25px;
+    border-bottom: 1px solid $color-border;
+
+    &__logo {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        @include title(rem(18));
+    }
+
+    &__toggle {
+        @include flex-center;
+        @include circle($tap-size);
+        border: 1px solid $color-border-strong;
+        background: $color-surface;
+
+        @include desktop {
+            display: none;
+        }
+    }
+}
+
+.nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 1;
+    padding: 12px 20px 20px;
+    background: $color-surface-alt;
+    visibility: hidden;
+    translate: 0 -8px;
+    transition: opacity 0.25s, translate 0.25s, visibility 0.25s;
+
+    &.is-open {
+        display: flex;
+        opacity: 1;
+        visibility: visible;
+        translate: 0;
+    }
+
+    ul {
+        @include flex-column(6px);
+        list-style: none;
+    }
+
+    a {
+        display: flex;
+        align-items: center;
+        min-height: $tap-size;
+        padding: 0 16px;
+        border-radius: $radius;
+        color: $color-text-muted;
+    }
+
+    .nav__cta {
+        background: $color-ink;
+        color: #fff;
+        font-weight: 600;
+    }
+    
+    @include desktop {
+        position: static;
+        padding: 0;
+        background: none;
+        opacity: 1;
+        visibility: visible;
+        translate: 0;
+
+        ul {
+            flex-direction: row;
+        }
+    }
+}
