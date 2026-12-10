@@ -10,5 +10,5 @@
         <li><a href="form">Sceller une capsule</a></li>
     </ul>
 
-    <p>© 2026 Capsule temporelle <a href="https://pf.soendev.fr" target="_blank">SoenDev</a></p>
+    <p>© 2026 Capsule temporelle - <a href="https://pf.soendev.fr" target="_blank">SoenDev</a></p>
 </footer>
