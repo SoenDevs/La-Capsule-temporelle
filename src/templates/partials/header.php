@@ -1,7 +1,7 @@
 <header class="header">
     <a href="index" class="header__logo"><img src="assets/icons/logo.png" alt="" width="34" height="34"> Capsule temporelle</a>
 
-    <button class="header__toggle" aria-expanded="false"><img src="assets/icons/menu.svg" alt="Menu"></button>
+    <button class="header__toggle"><img src="assets/icons/menu.svg" alt="Menu"></button>
 
     <nav class="nav">
         <ul>
