@@ -30,3 +30,39 @@ deviendront dynamiques : nommez vos classes en conséquence.
 Les 4 pages responsives, les sources SCSS et le CSS compilé, dans un dépôt GitHub.
 Le site doit être déployé sur GitHub Pages ou sur Vercel : rendez le lien du site et celui du
 dépôt.
+
+# La Capsule temporelle : Jour 2, le site
+dynamique
+
+## Partie 1 : L'objectif
+Dans première partie, vous avez intégré l'interface avec des données écrites en dur.
+Aujourd'hui, les capsules viennent d'une base de données et le site décide seul si une capsule
+est scellée ou ouverte. Votre intégration d'hier devient la vue de votre application.
+
+## Partie 2 : La base de données
+Le fichier capsule.sql, ci-joint, crée la base et la remplit avec des capsules de test, scellées et
+ouvertes. Importez-le avant de commencer. N'en modifiez pas le schéma.
+
+## Partie 3 : Les fonctionnalités
+Le mur affiche les capsules lues dans la base. Le site compare la date d'ouverture à la date du
+jour : une capsule s'ouvre le jour de sa date d'ouverture. Une capsule scellée n'affiche jamais
+son message. Elle indique le temps restant avant son ouverture, de façon lisible, par exemple
+dans 3 mois ou dans 12 jours.
+La page de détail s'affiche dans le bon état selon la date. Prévoyez le cas d'une capsule qui
+n'existe pas.
+Le formulaire d'hier enregistre la capsule en base. Vérifiez les données avant l'enregistrement.
+En cas d'erreur, expliquez le problème à l'utilisateur sans lui faire perdre sa saisie.
+
+## Partie 4 : Les filtres
+Ajoutez un filtre des capsules par état et par destinataire.
+
+## Partie 5 : Les contraintes
+Le site est écrit en PHP sans framework, organisé en MVC : modèles, vues et contrôleurs. Un
+point d'entrée unique oriente vers la bonne page. Le destinataire est simplement le nom d'une
+personne saisi dans le formulaire.
+Protégez la base contre les données envoyées par le formulaire. Le thème de chaque capsule
+reste visible grâce à vos classes SCSS d'hier. L'en-tête et le pied de page sont écrits une seule
+fois.
+
+## À rendre
+Le site fonctionnel, avec au minimum le mur, le détail et la création
